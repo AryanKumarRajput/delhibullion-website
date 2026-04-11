@@ -97,7 +97,7 @@ export default function ListingsFilterSidebar() {
           open={openSections.metal}
           onToggle={() => toggleSection("metal")}
         >
-          {["Gold", "Silver", "Platinum", "Diamond"].map((m) => (
+          {["Gold", "Silver", "Platinum"].map((m) => (
             <FilterCheckbox
               key={m}
               label={m}

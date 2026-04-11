@@ -206,7 +206,6 @@ export default function DashboardOverview({
               { label: "Gold 22K", value: "₹7,145/g", color: "text-yellow-600", bg: "bg-yellow-50" },
               { label: "Silver", value: "₹93.50/g", color: "text-slate-600", bg: "bg-slate-50" },
               { label: "Platinum", value: "₹3,190/g", color: "text-indigo-600", bg: "bg-indigo-50" },
-              { label: "Diamond", value: "₹3.08L/ct", color: "text-cyan-600", bg: "bg-cyan-50" },
             ].map((p) => (
               <div
                 key={p.label}

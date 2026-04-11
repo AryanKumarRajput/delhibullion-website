@@ -6,7 +6,7 @@ import type { DashboardSection } from "./SellerDashboardLayout";
 
 const sectionTitles: Record<DashboardSection, { title: string; desc: string }> = {
   overview: { title: "Dashboard Overview", desc: "Your shop's live status and quick actions" },
-  prices: { title: "Update Prices", desc: "Set your current gold, silver, platinum & diamond rates" },
+  prices: { title: "Update Prices", desc: "Set your current gold, silver & platinum rates" },
   making: { title: "Making Charges", desc: "Configure charges by jewellery type" },
   shop: { title: "Shop Details", desc: "Manage your public listing information" },
   activity: { title: "Activity Log", desc: "Recent price updates and changes" },

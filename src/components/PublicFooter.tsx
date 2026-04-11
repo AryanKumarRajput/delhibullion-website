@@ -17,7 +17,7 @@ export default function PublicFooter() {
             </div>
             <p className="text-sm text-slate-400 leading-relaxed mb-4">
               Delhi's most trusted platform for comparing live gold, silver,
-              platinum, and diamond prices from verified jewellers.
+              and platinum prices from verified jewellers.
             </p>
             <div className="flex items-center gap-2 text-xs text-slate-500">
               <Shield size={13} />
@@ -60,8 +60,7 @@ export default function PublicFooter() {
                 "Gold 22K Rate Delhi",
                 "Silver Rate Delhi",
                 "Platinum Rate Delhi",
-                "Diamond Price Delhi",
-              ]?.map((item) => (
+                              ]?.map((item) => (
                 <li key={item}>
                   <Link
                     href="/homepage"

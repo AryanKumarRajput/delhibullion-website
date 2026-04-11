@@ -61,7 +61,7 @@ const defaults: ShopDetailsForm = {
   gstNumber: "07AABCH1234A1Z5",
   bisLicense: "BIS/DL/2021/04512",
   description:
-    "Hazuri Jewellers has been serving Delhi since 1972. We specialise in 22K and 24K gold jewellery, BIS-hallmarked silver, and certified diamonds. Walk-in welcome — no appointment needed.",
+    "Hazuri Jewellers has been serving Delhi since 1972. We specialise in 22K and 24K gold jewellery, BIS-hallmarked silver, and certified platinum jewellery. Walk-in welcome — no appointment needed.",
   website: "https://hazurijewellers.in",
 };
 

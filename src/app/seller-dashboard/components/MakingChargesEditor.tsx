@@ -65,7 +65,7 @@ const jewelleryTypes = [
     key: "bracelet",
     label: "Bracelet / Kada",
     icon: "⌚",
-    desc: "Plain, diamond-cut, stone",
+    desc: "Plain, textured, stone",
     avgMarket: "8–12%",
   },
   {

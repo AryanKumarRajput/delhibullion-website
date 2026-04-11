@@ -17,7 +17,6 @@ const SELLERS_DATA = [
     gold22k: 7145,
     silver: 93.50,
     platinum: 3190,
-    diamond: 308000,
     makingCharges: 8,
     lastUpdated: "12 min ago",
     freshMins: 12,
@@ -38,7 +37,6 @@ const SELLERS_DATA = [
     gold22k: 7158,
     silver: 92.80,
     platinum: 3200,
-    diamond: 310000,
     makingCharges: 6,
     lastUpdated: "28 min ago",
     freshMins: 28,
@@ -59,7 +57,6 @@ const SELLERS_DATA = [
     gold22k: 7170,
     silver: 94.00,
     platinum: 3205,
-    diamond: 312000,
     makingCharges: 10,
     lastUpdated: "1 hr ago",
     freshMins: 60,
@@ -80,7 +77,6 @@ const SELLERS_DATA = [
     gold22k: 7185,
     silver: 95.00,
     platinum: 3215,
-    diamond: 315000,
     makingCharges: 12,
     lastUpdated: "45 min ago",
     freshMins: 45,
@@ -101,7 +97,6 @@ const SELLERS_DATA = [
     gold22k: 7148,
     silver: 93.80,
     platinum: 3195,
-    diamond: 309000,
     makingCharges: 7,
     lastUpdated: "2 hr ago",
     freshMins: 120,
@@ -122,7 +117,6 @@ const SELLERS_DATA = [
     gold22k: 7198,
     silver: 94.50,
     platinum: 3220,
-    diamond: 316000,
     makingCharges: 11,
     lastUpdated: "38 min ago",
     freshMins: 38,
@@ -143,7 +137,6 @@ const SELLERS_DATA = [
     gold22k: 7162,
     silver: 93.20,
     platinum: 3198,
-    diamond: 311000,
     makingCharges: 9,
     lastUpdated: "55 min ago",
     freshMins: 55,
@@ -164,7 +157,6 @@ const SELLERS_DATA = [
     gold22k: 7155,
     silver: 93.60,
     platinum: 3192,
-    diamond: 308500,
     makingCharges: 8,
     lastUpdated: "1.5 hr ago",
     freshMins: 90,
@@ -185,7 +177,6 @@ const SELLERS_DATA = [
     gold22k: 7150,
     silver: 93.10,
     platinum: 3188,
-    diamond: 307000,
     makingCharges: 7,
     lastUpdated: "20 min ago",
     freshMins: 20,
@@ -206,7 +197,6 @@ const SELLERS_DATA = [
     gold22k: 7180,
     silver: 94.20,
     platinum: 3210,
-    diamond: 313000,
     makingCharges: 10,
     lastUpdated: "1 hr ago",
     freshMins: 65,
@@ -227,7 +217,6 @@ const SELLERS_DATA = [
     gold22k: 7210,
     silver: 95.50,
     platinum: 3230,
-    diamond: 318000,
     makingCharges: 13,
     lastUpdated: "9 hr ago",
     freshMins: 540,
@@ -248,7 +237,6 @@ const SELLERS_DATA = [
     gold22k: 7168,
     silver: 93.90,
     platinum: 3202,
-    diamond: 311500,
     makingCharges: 9,
     lastUpdated: "32 min ago",
     freshMins: 32,
@@ -654,14 +642,6 @@ export default function SellerListingsTable() {
                                 </p>
                                 <p className="text-sm text-slate-700 font-mono">
                                   {seller.phone}
-                                </p>
-                              </div>
-                              <div>
-                                <p className="text-xs font-700 text-slate-500 uppercase tracking-wider mb-1.5">
-                                  Diamond Rate
-                                </p>
-                                <p className="price-value text-sm font-700 text-slate-900">
-                                  ₹{seller.diamond.toLocaleString("en-IN")} / carat
                                 </p>
                               </div>
                               <div className="flex items-end gap-3">

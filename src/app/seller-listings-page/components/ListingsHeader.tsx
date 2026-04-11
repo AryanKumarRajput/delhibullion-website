@@ -15,7 +15,7 @@ export default function ListingsHeader() {
             Delhi Jeweller Directory
           </h1>
           <p className="text-slate-500 mt-1 text-sm">
-            Compare gold, silver, platinum &amp; diamond prices from 28 verified
+            Compare gold, silver &amp; platinum prices from 28 verified
             Delhi jewellers · Sorted by Gold 24K price
           </p>
         </div>

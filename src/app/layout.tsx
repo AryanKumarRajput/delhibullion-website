@@ -3,15 +3,15 @@ import "@/styles/tailwind.css";
 import { Toaster } from "sonner";
 
 export const metadata: Metadata = {
-  title: "DelhiBullion — Live Gold, Silver & Diamond Prices in Delhi",
+  title: "DelhiBullion — Live Gold, Silver & Platinum Prices in Delhi",
   description:
-    "Compare real-time gold (24K, 22K), silver, platinum, and diamond prices from verified jewellers across Delhi. Find the best bullion rates near you.",
+    "Compare real-time gold (24K, 22K), silver, and platinum prices from verified jewellers across Delhi. Find the best bullion rates near you.",
   keywords:
     "gold rate Delhi today, silver price Delhi, jewellers Delhi, bullion price comparison, 24k gold rate, 22k gold rate",
   openGraph: {
     title: "DelhiBullion — Best Gold & Silver Prices in Delhi",
     description:
-      "Live comparison of gold, silver, platinum & diamond prices from Delhi jewellers.",
+      "Live comparison of gold, silver, and platinum prices from Delhi jewellers.",
     type: "website",
   },
 };

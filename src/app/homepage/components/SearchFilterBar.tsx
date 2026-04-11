@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Search, MapPin, ChevronDown, SlidersHorizontal } from "lucide-react";
 import { useRouter } from "next/navigation";
 
-const metalOptions = ["All Metals", "Gold 24K", "Gold 22K", "Silver", "Platinum", "Diamond"];
+const metalOptions = ["All Metals", "Gold 24K", "Gold 22K", "Silver", "Platinum"];
 const localityOptions = [
   "All Delhi",
   "Karol Bagh",
