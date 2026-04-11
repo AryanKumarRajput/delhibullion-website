@@ -7,7 +7,6 @@ const rates = [
   { label: "Gold 22K Avg", value: "₹7,185", change: "+0.29%", up: true },
   { label: "Silver Avg", value: "₹94.50", change: "−0.13%", up: false },
   { label: "Platinum Avg", value: "₹3,210", change: "+0.50%", up: true },
-  { label: "Diamond Avg", value: "₹3.12L/ct", change: "0.00%", up: null },
   { label: "Sellers Active", value: "24 / 28", change: "Live now", up: null },
 ];
 

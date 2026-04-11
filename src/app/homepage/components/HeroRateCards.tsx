@@ -68,22 +68,6 @@ const metalRates = [
     iconColor: "text-indigo-500",
     mcxRef: 3205,
   },
-  {
-    id: "diamond",
-    label: "Diamond",
-    sublabel: "1 carat · VS2 clarity",
-    value: 312000,
-    prevValue: 312000,
-    change: 0,
-    changePct: 0,
-    unit: "₹/ct",
-    color: "diamond",
-    bgClass: "from-cyan-50 to-sky-50",
-    borderClass: "border-cyan-200",
-    iconBg: "bg-cyan-100",
-    iconColor: "text-cyan-600",
-    mcxRef: null,
-  },
 ];
 
 function MetalIcon({ id }: { id: string }) {
@@ -92,7 +76,6 @@ function MetalIcon({ id }: { id: string }) {
     gold_22k: "Au",
     silver: "Ag",
     platinum: "Pt",
-    diamond: "◇",
   };
   return (
     <span className="font-mono text-sm font-700">{icons[id] || "·"}</span>
@@ -125,8 +108,8 @@ export default function HeroRateCards() {
         </button>
       </div>
 
-      {/* 5 cards: 3+2 layout — first row 3, second row 2 centered */}
-      <div className="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-5 gap-4">
+      {/* Metal cards */}
+      <div className="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-4 gap-4">
         {metalRates.map((metal, idx) => {
           const isUp = metal.change > 0;
           const isDown = metal.change < 0;
@@ -136,8 +119,7 @@ export default function HeroRateCards() {
             <div
               key={metal.id}
               className={`card-hover bg-gradient-to-br ${metal.bgClass} border ${metal.borderClass} rounded-xl p-4 cursor-pointer animate-fade-in ${
-                idx === 4
-                  ? "col-span-2 sm:col-span-1 xl:col-span-1" :""
+                ""
               }`}
               style={{ animationDelay: `${idx * 60}ms` }}
             >
@@ -183,9 +165,7 @@ export default function HeroRateCards() {
                     ? "text-red-700" :"text-slate-900"
                 }`}
               >
-                {metal.id === "diamond"
-                  ? `₹${(metal.value / 1000).toFixed(0)}K`
-                  : metal.value < 1000
+                {metal.value < 1000
                   ? `₹${metal.value.toFixed(2)}`
                   : `₹${metal.value.toLocaleString("en-IN")}`}
               </p>

@@ -20,7 +20,6 @@ type PriceFormData = {
   gold22k: string;
   silver: string;
   platinum: string;
-  diamond: string;
 };
 
 const MCX_REFS = {
@@ -28,7 +27,6 @@ const MCX_REFS = {
   gold22k: 7174,
   silver: 94.2,
   platinum: 3205,
-  diamond: 305000,
 };
 
 const CURRENT_PRICES = {
@@ -36,7 +34,6 @@ const CURRENT_PRICES = {
   gold22k: "7145",
   silver: "93.50",
   platinum: "3190",
-  diamond: "308000",
 };
 
 const metalFields = [
@@ -95,20 +92,6 @@ const metalFields = [
     iconBg: "bg-indigo-100 text-indigo-600",
     mcxKey: "platinum" as keyof typeof MCX_REFS,
     hint: "Premium segment. Leave as 0 if you don't stock platinum.",
-  },
-  {
-    key: "diamond" as keyof PriceFormData,
-    label: "Diamond",
-    sublabel: "VS2 clarity, 1 carat",
-    unit: "₹ per carat",
-    placeholder: "308000",
-    color: "border-cyan-300 focus:border-cyan-500",
-    bg: "bg-cyan-50",
-    headerBg: "bg-gradient-to-r from-cyan-50 to-sky-50 border-cyan-200",
-    icon: "◇",
-    iconBg: "bg-cyan-100 text-cyan-600",
-    mcxKey: "diamond" as keyof typeof MCX_REFS,
-    hint: "Enter price per carat for VS2 clarity. Grade and size affect price.",
   },
 ];
 
